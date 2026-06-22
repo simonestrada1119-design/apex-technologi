@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(193, 192, 209);
+}
+nav{
+    font-size: 35px;
+    background-color: rgb(142, 161, 224);
+    height: 60px;
+    padding-top: 20px;
+    display: flex;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    padding-left: 50px;
+}
+
+form{
+    text-align: center;
+    padding-top: 80px;
+}
+
+.logo{
+   padding-right: 5px;
+}
+.nav-links{
+    display: flex;
+    padding-left: 50px;
+    font-size: 30px;
+    margin: 10px;
+}
+.queja{
+    font-size: 20px;
+}
+.inicio{
+    font-size: 20px;
+}
+.registro{
+    font-size: 20px;
+}
